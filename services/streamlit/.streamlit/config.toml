@@ -1,0 +1,14 @@
+[server]
+baseUrlPath = "apps/bottleneck"
+address = "0.0.0.0"
+port = 8501
+enableCORS = true
+enableXsrfProtection = true
+[theme]
+base="dark"
+primaryColor="#21A7BA"        # JLR-ish teal accent
+backgroundColor="#0A192F"     # deep navy
+secondaryBackgroundColor="#0E233F"
+textColor="#E6EEF5"
+font="sans serif"
+

@@ -1,0 +1,23 @@
+line_id: FA3_FINAL_ASSEMBLY
+line_name: "FA3 - Final Assembly (Solihull)"
+stations:
+  S1: "ST10 - Body Infeed Gate"
+  S2: "ST20 - Left Door Fit"
+  S3: "ST30 - Right Door Fit"
+  S4: "ST40 - IP Mount & Wiring"
+  S5: "ST50 - Chassis Marriage"
+  S6: "ST60 - Fluids Fill"
+  S7: "ST70 - End-of-Line Electrical"
+  S8: "ST80 - Dyno & Roll Test"
+buffers:
+  B23: "BUF-A - Pre-Marriage Accumulator"
+  B56: "BUF-B - Pre-Dyno Accumulator"
+zones:
+  S1: "Z1 - Infeed"
+  S2: "Z1 - Infeed"
+  S3: "Z2 - Doors"
+  S4: "Z3 - Cabin"
+  S5: "Z4 - Marriage"
+  S6: "Z5 - Fluids"
+  S7: "Z6 - EOL-Electrical"
+  S8: "Z7 - EOL-Dyno"

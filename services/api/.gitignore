@@ -1,0 +1,9 @@
+.venv
+__pycache__
+.venv_api
+.pyc
+.venv_ui
+services\api\.venv_api
+services\streamlit\.venv_ui
+env.local.ps1
+

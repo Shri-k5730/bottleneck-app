@@ -1,0 +1,35 @@
+﻿version: "3.9"
+services:
+  api:
+    image: python:3.11-slim
+    working_dir: /app
+    environment:
+      - OBJECT_STORE_PATH=/data/bronze
+      - LOG_LEVEL=INFO
+    volumes:
+      - ../services/api:/app
+      - ../data/bronze:/data/bronze
+    command: bash -lc "pip install -r requirements.txt && python main.py"
+    ports:
+      - "8000:8000"
+
+  streamlit:
+    image: python:3.11-slim
+    working_dir: /app
+    environment:
+      - API_URL=http://localhost:8000
+    volumes:
+      - ../services/streamlit:/app
+      - ..:/
+    command: bash -lc "pip install -r requirements.txt && streamlit run app.py --server.address=0.0.0.0 --server.port=8501"
+    ports:
+      - "8501:8501"
+    depends_on: [api]
+
+  nginx:
+    image: nginx:1.27-alpine
+    volumes:
+      - ../services/nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+    ports:
+      - "8080:80"
+    depends_on: [api, streamlit]

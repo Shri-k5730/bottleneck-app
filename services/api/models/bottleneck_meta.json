@@ -1,0 +1,18 @@
+{
+  "features": [
+    "ct_S3",
+    "run_ratio",
+    "buf_blocked",
+    "buf_fill"
+  ],
+  "classes": [
+    "S3",
+    "S8"
+  ],
+  "rows": 18,
+  "labels_kept": [
+    "S3",
+    "S8"
+  ],
+  "least_class_count": 4
+}
