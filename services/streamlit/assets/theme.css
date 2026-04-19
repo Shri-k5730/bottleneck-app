@@ -1,0 +1,29 @@
+/* Layout + sidebar */
+.block-container { padding-top: 0.75rem; }
+section[data-testid="stSidebar"] { background: #0A192F; border-right: 1px solid #123150; }
+.sidebar-title { color: #E6EEF5; font-weight: 700; letter-spacing: .2px; }
+
+/* Cards */
+.card {
+  background: linear-gradient(180deg, rgba(17,45,78,.75), rgba(10,25,47,.85));
+  border: 1px solid #123150; border-radius: 14px; padding: 14px 16px;
+}
+
+/* Metric badge */
+.metric-badge {
+  display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px;
+  border-radius: 12px; background: #112D4E; border: 1px solid #1A3C5A;
+  color: #E6EEF5; font-weight: 600;
+}
+.metric-up { color: #7DF9FF; }   /* electric cyan for up */
+.metric-down { color: #FFC857; } /* amber for caution */
+
+/* Progress bars */
+div[role="progressbar"] > div { background: linear-gradient(90deg, #21A7BA, #7DF9FF); }
+
+/* Altair chart container */
+.js-plotly-plot, .vega-embed { background: transparent !important; }
+
+/* Buttons */
+.stButton > button { border-radius: 10px; border: 1px solid #1A3C5A; background: #113055; color: #E6EEF5; }
+.stButton > button:hover { border-color: #21A7BA; }
