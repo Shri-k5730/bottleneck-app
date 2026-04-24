@@ -6,4 +6,4 @@ __pycache__
 services\api\.venv_api
 services\streamlit\.venv_ui
 env.local.ps1
-
+.dev_token
